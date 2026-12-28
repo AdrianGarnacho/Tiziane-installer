@@ -4,7 +4,9 @@
 
 Programa gratuito para Windows y Mac que convierte lo que grabas en LOG en vídeo terminado, en tu propio ordenador. Está pensado para trabajos sencillos, como vídeo inmobiliario a 25 fps: cámara lenta fluida, planos estables, paredes rectas y el mismo color en todas las habitaciones. No hace falta saber etalonar. No sube nada a internet y no modifica los originales.
 
-[**Descargar Tiziane**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest) · [Cómo se usa](#cómo-se-usa) · [Preguntas](#preguntas) · [Licencia](#licencia)
+[**Descargar para Windows**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest/download/Tiziane-Setup.exe) · [**Descargar para Mac**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest/download/Tiziane-Mac.dmg) · [Instalación y novedades](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest) · [Cómo se usa](#cómo-se-usa) · [Preguntas](#preguntas) · [Licencia](#licencia)
+
+**¿Tienes una versión del antiguo repositorio Tiziane?** Esas versiones, incluida la 1.1.0, buscan actualizaciones en el repositorio anterior. Termina los trabajos en curso, cierra Tiziane e instala la nueva descarga a mano una vez. En Windows elige la carpeta de instalación actual. En Mac sustituye Tiziane en Aplicaciones. Conserva tus originales y las copias de seguridad de tus proyectos.
 
 ![Ventana de Tiziane con el original a la izquierda y el resultado a la derecha](docs/screenshot.es.webp)
 

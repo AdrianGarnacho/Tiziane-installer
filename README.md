@@ -4,7 +4,9 @@
 
 A free program for Windows and Mac that turns footage shot in LOG into finished video, on your own computer. It is made for simple jobs such as real estate at 25 fps: smooth slow motion, steady shots, straight walls and the same color in every room. You do not need to know how to grade. It uploads nothing and never changes the originals.
 
-[**Download Tiziane**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest) · [How to use it](#how-to-use-it) · [Questions](#questions) · [License](#license)
+[**Windows installer**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest/download/Tiziane-Setup.exe) · [**Mac installer**](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest/download/Tiziane-Mac.dmg) · [Installation and release notes](https://github.com/AdrianGarnacho/Tiziane-installer/releases/latest) · [How to use it](#how-to-use-it) · [Questions](#questions) · [License](#license)
+
+**Already using an early build from the old Tiziane repository?** Those builds, including 1.1.0, check the old repository for updates. Finish any jobs, quit Tiziane and install the new download manually once. On Windows choose the existing installation folder. On Mac replace Tiziane in Applications. Keep your originals and project backups.
 
 ![Tiziane window with the original on the left and the result on the right](docs/screenshot.webp)
 
