@@ -76,13 +76,15 @@ Times for a 4.4-second 4K LOG clip at 25 fps:
 
 | Task | RTX 4070, 12 GB | MacBook Pro M4, 24 GB |
 | --- | --- | --- |
-| Color and exposure | 8 s | 15 s |
-| Automatic denoise | 27 s | 63 s |
-| 2× slow motion, fast | 23 s | 57 s |
-| 2× slow motion, best quality | 33 s | 95 s |
-| 2× slow motion, stabilize, denoise and sharpen together | 49 s | 144 s |
+| Color and exposure | 15 s | 6 s |
+| Automatic denoise | 28 s | 10 s |
+| 2× slow motion, fast | 20 s | 25 s |
+| 2× slow motion, best quality | 31 s | 41 s |
+| 2× slow motion, stabilize, denoise and sharpen together | 57 s | 40 s |
 
-The Mac times use the test clip that `scripts/benchmark.py` makes and the RTX times a real one, so take the comparison as approximate. The first slow motion on a Mac takes a few seconds more, to prepare the model.
+Both computers used the same artificial clip and version 1.1.0. Real clips can take more or less time. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
+
+Close other programs that use the graphics card. With DaVinci Resolve open on the RTX 4070, everything together took three times as long.
 
 The "Real estate" recipe, with everything on, takes 47 seconds for an 8-second 4K clip on the RTX 4070.
 
