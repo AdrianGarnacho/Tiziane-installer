@@ -171,7 +171,7 @@ On a Mac, the program's folder is `~/Library/Application Support/Tiziane` and th
 
 **How do I open the DaVinci Intermediate files in Resolve?** With a DaVinci WG / Intermediate timeline you need no conversion. In a color managed project, set the input color space of the clips to DaVinci WG / Intermediate, because video files have no standard tag for it.
 
-**Is anything missing on the Mac?** Only the lens correction, because its version of FFmpeg does not include it. Importing from cards works the same, but on a Mac it has only been tested with simulated cards.
+**Is anything missing on the Mac?** No. Lens correction also works, with supported fixed focal length lenses. Importing from cards works the same, but on a Mac it has only been tested with simulated cards.
 
 **Does it work with AMD or Intel?** On Windows, yes, and it can encode with those cards, but the processor does the rest of the work.
 

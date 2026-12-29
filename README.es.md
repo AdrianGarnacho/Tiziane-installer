@@ -171,7 +171,7 @@ En un Mac, la carpeta del programa es `~/Library/Application Support/Tiziane` y 
 
 **¿Cómo abro en Resolve los archivos en DaVinci Intermediate?** Con la línea de tiempo en DaVinci WG / Intermediate no hace falta convertir nada. Si el proyecto usa gestión de color, pon DaVinci WG / Intermediate como espacio de entrada de los clips, porque los archivos de vídeo no tienen una etiqueta estándar para él.
 
-**¿Falta algo en el Mac?** Solo la corrección de lente, porque su versión de FFmpeg no la incluye. Importar desde tarjeta funciona igual, pero en Mac solo se ha probado con tarjetas simuladas.
+**¿Falta algo en el Mac?** No. La corrección de lente también funciona, con objetivos de focal fija compatibles. Importar desde tarjeta funciona igual, pero en Mac solo se ha probado con tarjetas simuladas.
 
 **¿Funciona con AMD o Intel?** En Windows sí, y puede codificar con esas tarjetas, pero el resto del cálculo lo hace el procesador.
 
