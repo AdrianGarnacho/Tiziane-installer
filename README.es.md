@@ -76,17 +76,17 @@ Tiempos con un clip 4K en LOG de 4,4 segundos a 25 fps:
 
 | Tarea | RTX 4070 de 12 GB | MacBook Pro M4 de 24 GB |
 | --- | --- | --- |
-| Color y exposición | 15 s | 6 s |
-| Quitar ruido, automático | 28 s | 10 s |
-| Cámara lenta 2×, rápida | 20 s | 25 s |
-| Cámara lenta 2×, mejor calidad | 31 s | 41 s |
-| Cámara lenta 2×, estabilizar, quitar ruido y nitidez a la vez | 57 s | 40 s |
+| Color y exposición | 10 s | 6 s |
+| Quitar ruido, automático | 11 s | 10 s |
+| Cámara lenta 2×, rápida | 13 s | 25 s |
+| Cámara lenta 2×, mejor calidad | 19 s | 42 s |
+| Cámara lenta 2×, estabilizar, quitar ruido y nitidez a la vez | 25 s | 39 s |
 
-Los dos equipos usaron el mismo clip artificial y la versión 1.1.0. Un clip real puede tardar más o menos. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
+Los dos equipos usaron el mismo clip artificial y la versión 1.2.0. Un clip real puede tardar más o menos. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
 
-Cierra otros programas que usen la gráfica. Con DaVinci Resolve abierto en la RTX 4070, todo a la vez tardó el triple.
+Cierra otros programas que usen la gráfica. En la versión 1.1.0, con DaVinci Resolve abierto en la RTX 4070, todo a la vez tardó el triple.
 
-La receta «Inmobiliaria», con todo activado, tarda 47 segundos con un clip 4K de 8 segundos en la RTX 4070.
+La receta «Inmobiliaria», con todo activado, tarda 30 segundos con un clip 4K de 8 segundos en la RTX 4070. Ese clip no es LOG; uno que lo sea puede tardar algo más.
 
 ## Instalar
 
