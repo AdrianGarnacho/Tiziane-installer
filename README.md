@@ -40,6 +40,7 @@ A free program for Windows and Mac that turns footage shot in LOG into finished 
 | **Look from a picture** | Drag a photo or a film frame and your videos take its air: contrast, tint of the shadows, greens and sky. Skin stays natural. You choose the intensity, save the look and share it. |
 | **Light** | Automatic exposure, contrast, highlights, shadows, whites, blacks, saturation, vibrance and clarity. It also removes the flicker of LED lamps. |
 | **Noise and sharpness** | Measures the grain of the clip and cleans it by comparing five frames in a row. |
+| **Clean voice** | Takes wind, traffic, air conditioning and hiss away from behind a voice, with DeepFilterNet 3. You choose how much. It is off until you turn it on, because it also takes away music and the sound of the place. **Even out the volume** is a separate switch that leaves the voice of every video about as loud, without distortion. |
 | **From 1080p to 4K** | Four ways to enlarge. **AI faithful**, the default, respects faces and letters. **AI sharp** and **AI sharpest** give a crisper picture, but part of the detail was not recorded and small letters can change; they need about half an hour for each minute of video with an RTX 4070, and an hour on a Mac with an M4. **Quick** does not use AI. |
 | **Cards and folders** | Copies your cards into a job and checks every file. The results go to one folder per job, with a folder inside for each camera. |
 | **Export** | 10-bit H.265, H.264, AV1, ProRes 422 HQ and DNxHR HQX, with three quality levels and resizing. |
@@ -112,11 +113,17 @@ You do not need Homebrew, Python or anything else beforehand. Everything it down
 ## How to use it
 
 1. Drag videos or folders into the window.
-2. Choose a recipe under **Videos**, such as "Real estate" or "Phone video", or open a tool on the left and move its controls. The picture changes right away. Under **Apply to**, choose this video or all of them.
+2. Choose a recipe under **Videos**, such as "Real estate" or "Phone video" (rest the cursor on one to see what it is for and what it does), or open a tool on the left and move its controls. The picture changes right away. Under **Apply to**, choose this video or all of them.
 3. To export only a part, drag the blue handles of the timeline, or press **I** and **O** at the first and last frame. **Space** plays the video with its new color.
 4. Click **Process**. Results are saved in `Videos\Tiziane` (`Movies/Tiziane` on a Mac), sorted by date and recipe. You can choose another folder in **Settings**.
 
 The controls apply to one video, to several or to the whole queue, and you can save your own recipes. If one video fails, the others continue.
+
+**To lose no time with bad shots,** Tiziane looks at a few moments of each video while the queue is stopped. It marks the ones that shake, are out of focus, very dark, with black shadows or with a lot of burnt light, and takes you to the moment. It is a hint, not a score: it changes nothing in the result, it can be wrong, and one click removes it. You can turn it off in **Settings**.
+
+**To fix them,** look at the recommendation: stabilize, raise the light or remove noise. The tool that helps changes color. **Fix** turns it on in that video, or in every marked one from **Videos**. It processes nothing, and you can change it afterwards. What cannot be recovered, such as missed focus, is told in the mark.
+
+**To keep the best of each video,** Tiziane follows the camera from start to end, in videos of up to 5 minutes, and suggests leaving out what is recorded while you place it or put it down. It also says which shots would look good in slow motion. You see it above the timeline and take it with **Trim** or **Slow motion**, one video at a time. Under **Videos**, the **See** button takes you to the next one with a suggestion. Nothing is trimmed until you say so, and the **✕** next to the length brings back the whole video. You can turn it off in **Settings**.
 
 **To give a whole shoot the same color,** leave one video as you like it and click **Use this video as the color reference**. The others follow its white balance, brightness and picture settings. Clips that show the same room are matched from the surfaces they share. **Find videos of the same room** groups them and suggests a reference for each room. To match only one room, select its videos first.
 
@@ -130,7 +137,7 @@ Results that need your eye go to a **Review** folder inside the job, for example
 
 **To leave it working,** turn on **Process when the copy finishes** in the import window. The videos of the cards are processed with the settings of the queue as soon as all the cards are copied. Tiziane checks first that the originals and the results fit on the disk. With **Shut down when finished** as well, the computer turns off at the end, unless a card was not copied completely.
 
-**To see the whole shoot at once,** open **Results** and choose the job. The contact sheet shows every clip before and after, and moving the mouse over a picture moves the line. The clips to review go first, with the reason and the moment. Open one to go straight to it, change its settings or discard it. **Save as picture** puts the whole sheet in one image.
+**To see the whole shoot at once,** open **Results** and choose the job. The contact sheet shows every clip before and after, and moving the mouse over a picture moves the line. The clips to review go first, with the reason and the moment. Open one to go straight to it, change its settings or discard it. **Save as picture** puts the whole sheet in one image. **Clear list** empties Results when it gets too full, and the **Delete** key (**⌫** on a Mac) takes out only the chosen one. Your videos stay in their folders, and you can show them in the list again.
 
 ![The folders of a job with three cameras, before processing](docs/organize.webp)
 

@@ -40,6 +40,7 @@ Programa gratuito para Windows y Mac que convierte lo que grabas en LOG en víde
 | **Look desde una imagen** | Arrastra una foto o un fotograma de película y tus vídeos toman su aire: contraste, tinte de las sombras, verdes y cielo. La piel sigue natural. Eliges la intensidad, guardas el look y lo compartes. |
 | **Luz** | Exposición automática, contraste, luces, sombras, blancos, negros, saturación, intensidad y claridad. También quita el parpadeo de las luces LED. |
 | **Ruido y nitidez** | Mide el grano del clip y lo limpia comparando cinco fotogramas seguidos. |
+| **Limpiar voz** | Quita el viento, el tráfico, el aire acondicionado y el siseo de detrás de una voz, con DeepFilterNet 3. Tú eliges cuánto. Está apagado hasta que lo enciendes, porque también quita la música y el sonido del lugar. **Igualar volumen** es otro interruptor, que deja la voz de todos los vídeos a un volumen parecido sin que sature. |
 | **De 1080p a 4K** | Cuatro formas de ampliar. **IA fiel**, la predeterminada, respeta caras y letras. **IA nitidez** e **IA nitidez máxima** dan una imagen más nítida, pero parte del detalle no se grabó y las letras pequeñas pueden cambiar; tardan cerca de media hora por cada minuto de vídeo con una RTX 4070, y una hora en un Mac con M4. **Rápido** no usa IA. |
 | **Tarjetas y carpetas** | Copia tus tarjetas a un trabajo y comprueba cada archivo. Los resultados quedan en una carpeta por trabajo, con otra dentro para cada cámara. |
 | **Exportar** | H.265 de 10 bits, H.264, AV1, ProRes 422 HQ y DNxHR HQX, con tres calidades y cambio de tamaño. |
@@ -112,11 +113,17 @@ No hace falta tener Homebrew, Python ni nada más. Todo lo que descarga va a `~/
 ## Cómo se usa
 
 1. Arrastra vídeos o carpetas a la ventana.
-2. Elige una receta en **Vídeos**, como «Inmobiliaria» o «Vídeo de móvil», o abre una herramienta a la izquierda y mueve sus ajustes. La imagen cambia al momento. En **Aplicar a** eliges si es para este vídeo o para todos.
+2. Elige una receta en **Vídeos**, como «Inmobiliaria» o «Vídeo de móvil» (al dejar el cursor encima, un cartel dice para qué sirve y qué hace), o abre una herramienta a la izquierda y mueve sus ajustes. La imagen cambia al momento. En **Aplicar a** eliges si es para este vídeo o para todos.
 3. Si quieres exportar solo una parte, arrastra los tiradores azules de la línea de tiempo, o pulsa **I** y **O** en el primer y el último fotograma. Con **Espacio** se reproduce el vídeo con su color nuevo.
 4. Pulsa **Procesar**. Los resultados se guardan en `Vídeos\Tiziane` (`Películas/Tiziane` en un Mac), ordenados por fecha y receta. En **Ajustes** puedes elegir otra carpeta.
 
 Los ajustes valen para un vídeo, para varios o para toda la cola, y puedes guardar tus propias recetas. Si un vídeo falla, los demás siguen.
+
+**Para no perder tiempo con planos malos,** Tiziane mira unos momentos de cada vídeo mientras la cola está parada. Marca los que tiemblan, están desenfocados, muy oscuros, con sombras negras o con mucha luz quemada, y te lleva al momento. Es un aviso, no una nota: no cambia el resultado, puede equivocarse y lo quitas con un clic. Se apaga en **Ajustes**.
+
+**Para arreglarlos,** mira la recomendación: estabilizar, subir la luz o quitar ruido. La herramienta que ayuda cambia de color. **Arreglar** la enciende en ese vídeo, o en todos los marcados desde **Vídeos**. No procesa nada, y puedes cambiarlo después. Lo que no se puede recuperar, como un desenfoque, se dice en el aviso.
+
+**Para quedarte con lo mejor de cada vídeo,** Tiziane sigue la cámara de principio a fin, en los que duran hasta 5 minutos, y propone quitar lo que se graba mientras la colocas o la bajas. También dice qué planos irían bien a cámara lenta. Lo ves encima de la línea de tiempo y lo aceptas con **Recortar** o **Cámara lenta**, vídeo a vídeo. Desde **Vídeos**, el botón **Ver** te lleva al siguiente que tiene una propuesta. No se recorta nada hasta que tú lo dices, y con la **✕** junto a la duración vuelve el vídeo entero. Se apaga en **Ajustes**.
 
 **Para dar el mismo color a todo un rodaje,** deja un vídeo a tu gusto y pulsa **Usar como referencia de color**. Los demás siguen su balance de blancos, su brillo y sus ajustes de imagen. Los clips que muestran la misma habitación se igualan con las superficies que comparten. **Buscar vídeos de la misma habitación** los agrupa y propone una referencia para cada una. Para igualar solo una habitación, selecciona antes sus vídeos.
 
@@ -134,7 +141,7 @@ Los resultados que conviene mirar van a una carpeta **Review** dentro del trabaj
 
 **Para dejarlo trabajando,** enciende **Procesar al terminar de copiar** en la ventana de importar. Los vídeos de las tarjetas se procesan con los ajustes de la cola en cuanto se copian todas. Tiziane comprueba antes que los originales y los resultados caben en el disco. Si además enciendes el apagado automático, el ordenador se apaga al final, salvo que una tarjeta no se haya copiado entera.
 
-**Para ver todo el rodaje de un vistazo,** abre **Resultados** y elige el trabajo. La hoja de contactos enseña cada clip antes y después, y al pasar el ratón por una imagen se mueve la línea. Los clips por revisar van primero, con el motivo y el momento. Abre uno para ir directo a ese punto, cambiar sus ajustes o descartarlo. **Guardar como imagen** pone toda la hoja en una sola imagen.
+**Para ver todo el rodaje de un vistazo,** abre **Resultados** y elige el trabajo. La hoja de contactos enseña cada clip antes y después, y al pasar el ratón por una imagen se mueve la línea. Los clips por revisar van primero, con el motivo y el momento. Abre uno para ir directo a ese punto, cambiar sus ajustes o descartarlo. **Guardar como imagen** pone toda la hoja en una sola imagen. **Limpiar lista** vacía Resultados cuando se llena demasiado, y la tecla **Supr** (**⌫** en un Mac) quita solo el elegido. Tus vídeos siguen en sus carpetas y puedes volver a mostrarlos en la lista.
 
 ![Las carpetas de un trabajo con tres cámaras, antes de procesar](docs/organize.es.webp)
 

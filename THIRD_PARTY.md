@@ -23,6 +23,7 @@ The window uses [Qt for Python](https://doc.qt.io/qtforpython-6/) (PySide6-Essen
 | --- | --- | --- |
 | [Practical-RIFE 4.25](https://github.com/hzwer/Practical-RIFE) | Motion, slow motion and smoothness | [MIT](src/tiziane/vendor/rife/LICENSE). Adapted code. The model is downloaded |
 | [PULSE](https://huggingface.co/Phips/PULSE) | Enlarging | [MIT](src/tiziane/vendor/pulse/LICENSE). Adapted code and model |
+| [DeepFilterNet 3](https://github.com/Rikorose/DeepFilterNet) | Cleaning the voice | [MIT](src/tiziane/vendor/deepfilternet/LICENSE), which the author lets you choose instead of Apache 2.0. Adapted code and model |
 | [Real-ESRGAN x2plus](https://github.com/xinntao/Real-ESRGAN) | Extra sharpness when enlarging | [BSD 3](src/tiziane/vendor/realesrgan/LICENSE), with the network of [BasicSR](https://github.com/XPixelGroup/BasicSR) under [Apache 2.0](src/tiziane/vendor/realesrgan/LICENSE-BasicSR). Adapted code. The model is downloaded |
 | [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) | Finding the skin in the reference picture of a look | [MIT](src/tiziane/models/face/LICENSE) |
 | [AMD FidelityFX CAS](https://github.com/GPUOpen-Effects/FidelityFX-CAS) | Adaptive sharpening | [MIT](licenses/AMD-FidelityFX-CAS.txt). Adapted formula |
