@@ -8,7 +8,7 @@ Tiziane does not include these programs. The setup downloads them unchanged from
 
 | Program | Used for | License | Source code |
 | --- | --- | --- | --- |
-| [FFmpeg](https://ffmpeg.org) | Reading and writing video | [GPL 3](licenses/GPL-3.0.txt) | Windows: [version 8.1.2](https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz) in the [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) build. Mac: [version 9.1.0](https://ffmpeg.org/releases/ffmpeg-9.1.0.tar.xz) in the [conda-forge](https://github.com/conda-forge/ffmpeg-feedstock) build |
+| [FFmpeg](https://ffmpeg.org) | Reading and writing video | [GPL 3](licenses/GPL-3.0.txt) | Windows: [version 8.1.2](https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz) in the [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) build. Mac: [version 9.1](https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz) in the [conda-forge](https://github.com/conda-forge/ffmpeg-feedstock) build |
 | [Gyroflow 1.7.1](https://github.com/gyroflow/gyroflow) | Gyroscope stabilization | [GPL 3](licenses/GPL-3.0.txt), with its own exception | [Version 1.7.1](https://github.com/gyroflow/gyroflow/tree/v1.7.1) |
 | [ExifTool 13.69](https://exiftool.org) | Reading the notes of each camera | Artistic or GPL | [Windows](https://github.com/photostructure/exiftool-vendored.exe) and [Mac](https://github.com/photostructure/exiftool-vendored.pl) packages |
 | [micromamba](https://github.com/mamba-org/mamba) | Downloading Python and FFmpeg on Mac, only during the setup | BSD 3 | Its page |
