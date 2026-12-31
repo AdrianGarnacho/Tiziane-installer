@@ -73,17 +73,18 @@ Programa gratuito para Windows y Mac que convierte lo que grabas en LOG en víde
 - Unos 10 GB libres en Windows, o 3 GB en Mac, y conexión a internet para instalarlo. Después funciona sin conexión.
 - En Windows, una tarjeta NVIDIA si quieres que vaya rápido. Sin ella todo funciona, pero la cámara lenta es muy lenta.
 
-Tiempos con un clip 4K en LOG de 4,4 segundos a 25 fps:
+Segundos con un clip de 8 segundos a 25 fps, con una sola tarea en cada uno:
 
 | Tarea | RTX 4070 de 12 GB | MacBook Pro M4 de 24 GB |
 | --- | --- | --- |
-| Color y exposición | 10 s | 6 s |
-| Quitar ruido, automático | 11 s | 10 s |
-| Cámara lenta 2×, rápida | 13 s | 25 s |
-| Cámara lenta 2×, mejor calidad | 19 s | 42 s |
-| Cámara lenta 2×, estabilizar, quitar ruido y nitidez a la vez | 25 s | 39 s |
+| De LOG a Rec.709 | 8,8 | 8,6 |
+| Cámara lenta 2×, rápida | 20,0 | 45,3 |
+| Estabilizar | 8,2 | 10,4 |
+| Quitar ruido, automático | 12,7 | 15,6 |
+| De 1080p a 4K | 16,3 | 31,6 |
+| Los cinco vídeos en la cola | 55,4 | 105,1 |
 
-Los dos equipos usaron el mismo clip artificial y la versión 1.2.0. Un clip real puede tardar más o menos. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
+Medido con la versión 1.5.0 y los mismos clips 4K en los dos equipos; el de ampliar es 1080p. Los tuyos pueden tardar más o menos. La cámara lenta de mejor calidad tarda más. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
 
 Cierra otros programas que usen la gráfica. En la versión 1.1.0, con DaVinci Resolve abierto en la RTX 4070, todo a la vez tardó el triple.
 

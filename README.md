@@ -73,17 +73,18 @@ A free program for Windows and Mac that turns footage shot in LOG into finished 
 - About 10 GB free on Windows, or 3 GB on a Mac, and an internet connection to install it. After that it works offline.
 - On Windows, an NVIDIA card if you want it to be fast. Without one everything works, but slow motion is very slow.
 
-Times for a 4.4-second 4K LOG clip at 25 fps:
+Seconds for an 8-second clip at 25 fps, with one task in each:
 
 | Task | RTX 4070, 12 GB | MacBook Pro M4, 24 GB |
 | --- | --- | --- |
-| Color and exposure | 10 s | 6 s |
-| Automatic denoise | 11 s | 10 s |
-| 2× slow motion, fast | 13 s | 25 s |
-| 2× slow motion, best quality | 19 s | 42 s |
-| 2× slow motion, stabilize, denoise and sharpen together | 25 s | 39 s |
+| LOG to Rec.709 | 8.8 | 8.6 |
+| 2× slow motion, fast | 20.0 | 45.3 |
+| Stabilize | 8.2 | 10.4 |
+| Automatic denoise | 12.7 | 15.6 |
+| From 1080p to 4K | 16.3 | 31.6 |
+| The five videos in the queue | 55.4 | 105.1 |
 
-Both computers used the same artificial clip and version 1.2.0. Real clips can take more or less time. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
+Measured with version 1.5.0 and the same 4K clips on both computers; the one to enlarge is 1080p. Your clips can take more or less time. Best quality slow motion takes longer. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
 
 Close other programs that use the graphics card. In version 1.1.0, with DaVinci Resolve open on the RTX 4070, everything together took three times as long.
 
