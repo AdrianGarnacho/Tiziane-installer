@@ -78,14 +78,14 @@ Segundos con un clip de 8 segundos a 25 fps, con una sola tarea en cada uno:
 
 | Tarea | RTX 4070 de 12 GB | MacBook Pro M4 de 24 GB |
 | --- | --- | --- |
-| De LOG a Rec.709 | 8,6 | 8,7 |
-| Cámara lenta 2×, rápida | 20,4 | 46,5 |
-| Estabilizar | 7,5 | 10,4 |
-| Quitar ruido, automático | 12,8 | 19,2 |
-| De 1080p a 4K | 16,2 | 31,8 |
-| Los cinco vídeos en la cola | 56,1 | 110,5 |
+| De LOG a Rec.709 | 8,6 | 8,5 |
+| Cámara lenta 2×, rápida | 20,3 | 46,1 |
+| Estabilizar | 7,6 | 10,0 |
+| Quitar ruido, automático | 12,8 | 18,8 |
+| De 1080p a 4K | 16,2 | 31,6 |
+| Los cinco vídeos en la cola | 55,9 | 108,8 |
 
-Medido con la versión 1.7.0 y los mismos clips 4K en los dos equipos; el de ampliar es 1080p. Los tuyos pueden tardar más o menos. La cámara lenta de mejor calidad tarda más. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
+Medido con la versión 1.8.0 y los mismos clips 4K en los dos equipos; el de ampliar es 1080p. Los tuyos pueden tardar más o menos. La cámara lenta de mejor calidad tarda más. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
 
 Cierra otros programas que usen la gráfica. En la versión 1.1.0, con DaVinci Resolve abierto en la RTX 4070, todo a la vez tardó el triple.
 

@@ -78,14 +78,14 @@ Seconds for an 8-second clip at 25 fps, with one task in each:
 
 | Task | RTX 4070, 12 GB | MacBook Pro M4, 24 GB |
 | --- | --- | --- |
-| LOG to Rec.709 | 8.6 | 8.7 |
-| 2× slow motion, fast | 20.4 | 46.5 |
-| Stabilize | 7.5 | 10.4 |
-| Automatic denoise | 12.8 | 19.2 |
-| From 1080p to 4K | 16.2 | 31.8 |
-| The five videos in the queue | 56.1 | 110.5 |
+| LOG to Rec.709 | 8.6 | 8.5 |
+| 2× slow motion, fast | 20.3 | 46.1 |
+| Stabilize | 7.6 | 10.0 |
+| Automatic denoise | 12.8 | 18.8 |
+| From 1080p to 4K | 16.2 | 31.6 |
+| The five videos in the queue | 55.9 | 108.8 |
 
-Measured with version 1.7.0 and the same 4K clips on both computers; the one to enlarge is 1080p. Your clips can take more or less time. Best quality slow motion takes longer. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
+Measured with version 1.8.0 and the same 4K clips on both computers; the one to enlarge is 1080p. Your clips can take more or less time. Best quality slow motion takes longer. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
 
 Close other programs that use the graphics card. In version 1.1.0, with DaVinci Resolve open on the RTX 4070, everything together took three times as long.
 
