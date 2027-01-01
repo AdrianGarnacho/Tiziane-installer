@@ -32,7 +32,7 @@ Programa gratuito para Windows y Mac que convierte lo que grabas en LOG en víde
 | --- | --- |
 | **Cámara lenta** | 2, 4 u 8 veces más lento, o más fps. RIFE 4.25 crea los fotogramas que faltan. No mezcla planos distintos y el sonido se alarga sin cambiar de tono. |
 | **Inmobiliaria, en un clic** | Una receta que convierte el LOG, iguala el color de todas las habitaciones, estabiliza, endereza las paredes, corrige las luces que parpadean y ralentiza a la mitad. |
-| **Estabilizar** | Usa el giroscopio de la cámara con Gyroflow. Si el clip no lo guarda, sigue la imagen. Hay cuatro fuerzas, desde suave hasta trípode. |
+| **Estabilizar** | Sigue la imagen para saber cómo se movió la cámara. Si la imagen no basta, como a oscuras, usa el giroscopio de la cámara con Gyroflow. Hay cuatro fuerzas, desde suave hasta trípode. |
 | **Paredes rectas** | Nivela el vídeo y pone verticales paredes, puertas y ventanas. |
 | **Color** | Reconoce el perfil con el que grabó la cámara y lo pasa a Rec.709, listo para ver. La curva se adapta a cada clip, así que las ventanas y las lámparas conservan su detalle en vez de quedarse en manchas blancas. |
 | **Color para DaVinci Resolve** | Entrega cualquier cámara en DaVinci Intermediate. Todos tus clips entran en Resolve en el mismo espacio, sin un CST para cada uno. En log solo se aplican cambios que un CST interpreta bien: blancos, exposición, parpadeo y ruido. |
@@ -78,14 +78,14 @@ Segundos con un clip de 8 segundos a 25 fps, con una sola tarea en cada uno:
 
 | Tarea | RTX 4070 de 12 GB | MacBook Pro M4 de 24 GB |
 | --- | --- | --- |
-| De LOG a Rec.709 | 8,8 | 8,6 |
-| Cámara lenta 2×, rápida | 20,0 | 45,3 |
-| Estabilizar | 8,2 | 10,4 |
-| Quitar ruido, automático | 12,7 | 15,6 |
-| De 1080p a 4K | 16,3 | 31,6 |
-| Los cinco vídeos en la cola | 55,4 | 105,1 |
+| De LOG a Rec.709 | 8,6 | 8,7 |
+| Cámara lenta 2×, rápida | 20,4 | 46,5 |
+| Estabilizar | 7,5 | 10,4 |
+| Quitar ruido, automático | 12,8 | 19,2 |
+| De 1080p a 4K | 16,2 | 31,8 |
+| Los cinco vídeos en la cola | 56,1 | 110,5 |
 
-Medido con la versión 1.5.0 y los mismos clips 4K en los dos equipos; el de ampliar es 1080p. Los tuyos pueden tardar más o menos. La cámara lenta de mejor calidad tarda más. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
+Medido con la versión 1.7.0 y los mismos clips 4K en los dos equipos; el de ampliar es 1080p. Los tuyos pueden tardar más o menos. La cámara lenta de mejor calidad tarda más. En Mac, la primera cámara lenta de cada tamaño tarda hasta 20 segundos más, porque prepara el modelo.
 
 Cierra otros programas que usen la gráfica. En la versión 1.1.0, con DaVinci Resolve abierto en la RTX 4070, todo a la vez tardó el triple.
 

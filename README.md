@@ -32,7 +32,7 @@ A free program for Windows and Mac that turns footage shot in LOG into finished 
 | --- | --- |
 | **Slow motion** | 2, 4 or 8 times slower, or more fps. RIFE 4.25 creates the missing frames. It never blends two different shots, and the sound stretches without changing pitch. |
 | **Real estate, in one click** | A recipe that converts LOG, matches the color of every room, steadies the shot, straightens the walls, evens out flickering lamps and slows it down 2×. |
-| **Stabilize** | Uses the camera's gyroscope through Gyroflow. If the clip has no gyroscope data, it follows the picture. Four strengths, from gentle to tripod. |
+| **Stabilize** | Follows the picture to find out how the camera moved. If the picture does not tell, as in the dark, it uses the camera's gyroscope through Gyroflow. Four strengths, from gentle to tripod. |
 | **Straight walls** | Levels the video and makes walls, doors and windows vertical. |
 | **Color** | Recognizes the profile the camera recorded in and converts it to Rec.709, ready to watch. The curve adapts to each clip, so windows and lamps keep their detail instead of turning into white patches. |
 | **Color for DaVinci Resolve** | Delivers any camera in DaVinci Intermediate. All your clips enter Resolve in the same space, without a color space transform for each one. LOG results only get changes that a color space transform reads correctly: white balance, exposure, flicker and noise. |
@@ -78,14 +78,14 @@ Seconds for an 8-second clip at 25 fps, with one task in each:
 
 | Task | RTX 4070, 12 GB | MacBook Pro M4, 24 GB |
 | --- | --- | --- |
-| LOG to Rec.709 | 8.8 | 8.6 |
-| 2× slow motion, fast | 20.0 | 45.3 |
-| Stabilize | 8.2 | 10.4 |
-| Automatic denoise | 12.7 | 15.6 |
-| From 1080p to 4K | 16.3 | 31.6 |
-| The five videos in the queue | 55.4 | 105.1 |
+| LOG to Rec.709 | 8.6 | 8.7 |
+| 2× slow motion, fast | 20.4 | 46.5 |
+| Stabilize | 7.5 | 10.4 |
+| Automatic denoise | 12.8 | 19.2 |
+| From 1080p to 4K | 16.2 | 31.8 |
+| The five videos in the queue | 56.1 | 110.5 |
 
-Measured with version 1.5.0 and the same 4K clips on both computers; the one to enlarge is 1080p. Your clips can take more or less time. Best quality slow motion takes longer. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
+Measured with version 1.7.0 and the same 4K clips on both computers; the one to enlarge is 1080p. Your clips can take more or less time. Best quality slow motion takes longer. On a Mac, the first slow motion at each size takes up to 20 seconds more, to prepare the model.
 
 Close other programs that use the graphics card. In version 1.1.0, with DaVinci Resolve open on the RTX 4070, everything together took three times as long.
 
